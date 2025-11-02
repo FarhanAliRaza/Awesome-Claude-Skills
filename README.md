@@ -30,6 +30,9 @@ This repository includes a diverse collection of example skills demonstrating di
 - **canvas-design** - Design beautiful visual art in .png and .pdf formats using design philosophies
 - **slack-gif-creator** - Create animated GIFs optimized for Slack's size constraints
 
+## Content Creation
+- **youtube-script-writing** - Write engaging YouTube video scripts that maximize viewer retention and channel growth using proven strategies for ideas, packaging, intros, and content structure
+
 ## Development & Technical
 - **artifacts-builder** - Build complex claude.ai HTML artifacts using React, Tailwind CSS, and shadcn/ui components
 - **mcp-server** - Guide for creating high-quality MCP servers to integrate external APIs and services
